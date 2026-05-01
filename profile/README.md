@@ -18,7 +18,7 @@ Sub-second confirmation · Dedicated SWQoS · Native Anti-MEV
 
 BoltTx is a high-performance transaction relay built for serious Solana traders, market makers, and infrastructure teams.
 
-- ⚡ **Sub-second confirmation** — Average end-to-end latency under 500ms
+- ⚡ **Sub-second confirmation** — Ultra-low latency transaction delivery
 - 🛡️ **Dedicated SWQoS** — Stake-weighted QoS slots for guaranteed throughput
 - 🚫 **Native Anti-MEV** — Built-in protection against sandwich attacks
 - 📊 **99%+ landing rate** — Reliable in any network condition
